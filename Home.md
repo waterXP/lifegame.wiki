@@ -2,7 +2,7 @@ Welcome to the lifegame wiki!
 =============================
 A ~ Test
 --------
->A test for js study...
+>A test for js...
 * test1
 * test2
 * test3
